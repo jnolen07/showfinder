@@ -20,10 +20,10 @@ export default function GenreChips({ selected, onChange, label }) {
               key={g.id}
               onClick={() => toggle(g.id)}
               aria-pressed={active}
-              className={`flex shrink-0 items-center gap-1.5 rounded-full border-2 px-3.5 py-1.5 text-sm font-semibold transition ${
+              className={`flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-sm font-medium transition ${
                 active
-                  ? `border-transparent ${g.color} text-white shadow-[0_3px_0_#8E0F1C]`
-                  : 'border-white/10 bg-white/[.04] text-zinc-200 hover:border-white/30 hover:text-white'
+                  ? 'border-amber-300 bg-amber-300 text-black'
+                  : 'border-white/10 bg-white/[.03] text-zinc-300 hover:border-white/25 hover:text-white'
               }`}
             >
               {active ? <Check size={14} /> : <span aria-hidden>{g.emoji}</span>}
